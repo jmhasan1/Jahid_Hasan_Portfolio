@@ -1,43 +1,21 @@
-# Jahid Hasan — Portfolio
+# Jahid Hasan — AI/ML Portfolio
 
-A responsive, static portfolio for **Jahid Hasan**, focused on AI/ML engineering, generative AI, computer vision, and MLOps.
+Responsive static portfolio based on the supplied dashboard design.
 
-## Run locally
+## Files
+- `index.html` — page content and accessible navigation
+- `style.css` — dark dashboard styling and responsive breakpoints
+- `script.js` — mobile navigation, project filters, detail dialogs and interactions
+- `images/jahid-hasan.jpg` — supplied professional portrait
 
-No build step or package manager is required.
-
-```bash
-python -m http.server 8000
-```
-
-Open <http://localhost:8000>.
+## Preview locally
+Run `python -m http.server 8000` from this folder, then open `http://localhost:8000`.
 
 ## Deploy to GitHub Pages
+Upload the contents of this folder (not the enclosing folder) to the root of `jmhasan1/Jahid_Hasan_Portfolio`, commit to `main`, and configure Pages to deploy from the root directory.
 
-1. Extract the ZIP contents into the root of `jmhasan1/Jahid_Hasan_Portfolio`.
-2. Ensure `index.html`, `style.css`, and `script.js` are in the repository root.
-3. In repository Settings → Pages, publish from `main` / root.
-4. Keep the legacy repository `Jahid_Portfolio` unchanged until you have reviewed the new live site and are ready to switch your primary portfolio URL.
-
-## Features
-
-- Responsive navigation with active section state
-- Rotating AI engineering positioning statement
-- Scroll reveal enhancements with reduced-motion support
-- Interactive project filters
-- Accessible project detail modal with keyboard focus handling
-- Responsive project, education, learning, writing, and contact sections
-- SEO and social sharing metadata
-
-## Content and accuracy notes
-
-- Education details and CGPAs follow the existing portfolio and information supplied by Jahid.
-- Selected projects link to their corresponding GitHub repositories.
-- The experience section intentionally avoids invented years of employment, client counts, or fabricated employers.
-- Courses and independent study are labelled as learning rather than formal degrees.
-- The résumé button points to the PDF currently hosted in the legacy portfolio repository. Move the latest approved résumé into this repository at `assets/resume_jahid.pdf` and update the link in `index.html` when that file is ready.
-- Contact email and public profile links follow the current portfolio.
-
-## Customization
-
-Project data for modal windows is maintained in the `projects` object in `script.js`. Project card markup and category filters are in `index.html`. Theme variables and responsive rules are in `style.css`.
+## Before publishing
+- Confirm the résumé PDF URL points to the current résumé.
+- Verify email and social links.
+- Review project links and project descriptions.
+- Education values are based on the supplied portfolio source. No GitHub-star counts or employment metrics have been invented.
